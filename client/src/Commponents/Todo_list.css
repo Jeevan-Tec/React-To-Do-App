@@ -1,0 +1,81 @@
+/* Todo_list.css */
+
+/* Container styling */
+.container1 {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Heading */
+h4 {
+  font-weight: bold;
+  color: #333;
+}
+
+/* Table styling */
+table {
+  background-color: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Input fields in edit mode */
+input.form-control,
+textarea.form-control {
+  font-size: 14px;
+  border-radius: 6px;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  transition: border-color 0.2s ease;
+}
+
+input.form-control:focus,
+textarea.form-control:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Button styles */
+button.btn {
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 14px;
+}
+
+button.btn-sm {
+  font-size: 13px;
+  padding: 5px 10px;
+}
+
+button.me-2 {
+  margin-right: 6px;
+}
+
+/* Table row status colors */
+.table-success {
+  background-color: #d4edda !important;
+}
+
+.table-warning {
+  background-color: #fff3cd !important;
+}
+
+/* Responsive layout on small screens */
+@media (max-width: 768px) {
+  .container1 {
+    padding: 10px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  th, td {
+    padding: 6px;
+  }
+
+  button.btn {
+    margin-bottom: 5px;
+  }
+}
